@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photo Anh Đức — Studio chụp ảnh Cinematic | Cưới · Tốt nghiệp · Sự kiện</title>
+<meta name="description" content="Photo Anh Đức — Studio nhiếp ảnh cinematic chuyên nghiệp. Chụp ảnh cưới, tốt nghiệp, sự kiện, gia đình. 8+ năm kinh nghiệm, 500+ buổi chụp, phong cách điện ảnh độc đáo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="page-grain"></div>
+
+<!-- ══════════ HEADER ══════════ -->
+<header class="site-header" id="site-header">
+  <a class="hdr-brand" href="#hero">
+    <span class="hdr-brand-name">PHOTO <b>ANH ĐỨC</b></span>
+    <span class="hdr-brand-tag">Studio · Nhiếp ảnh</span>
+  </a>
+  <nav class="hdr-nav" aria-label="Navigation">
+    <a href="#services">Dịch vụ</a>
+    <a href="#portfolio">Bộ ảnh</a>
+    <a href="#process">Quy trình</a>
+    <a href="#pricing">Bảng giá</a>
+    <a href="#contact">Liên hệ</a>
+  </nav>
+  <div class="hdr-actions">
+    <a href="#contact" class="btn btn-gold btn-sm"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i>Đặt lịch chụp</a>
+    <button class="hamburger" id="hamburger" aria-label="Mở menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile nav drawer -->
+<div class="mob-drawer" id="mob-drawer" aria-hidden="true">
+  <div class="mob-scrim" id="mob-scrim"></div>
+  <nav class="mob-panel">
+    <div class="mob-panel-top">
+      <span class="hdr-brand-name">PHOTO <b>ANH ĐỨC</b></span>
+      <button class="mob-close" id="mob-close" aria-label="Đóng"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    </div>
+    <a href="#hero"       class="mob-link" data-close>Trang chủ</a>
+    <a href="#services"   class="mob-link" data-close>Dịch vụ</a>
+    <a href="#portfolio"  class="mob-link" data-close>Bộ ảnh</a>
+    <a href="#process"    class="mob-link" data-close>Quy trình</a>
+    <a href="#pricing"    class="mob-link" data-close>Bảng giá</a>
+    <a href="#contact"    class="mob-link" data-close>Liên hệ</a>
+    <a href="#contact" class="btn btn-gold mob-cta-btn" data-close><i class="fa-solid fa-calendar-check" aria-hidden="true"></i>Đặt lịch chụp</a>
+  </nav>
+</div>
+
+<!-- ══════════ HERO — 3D CINEMATIC CAROUSEL ══════════ -->
+<section class="hero-stage" id="hero" aria-label="Photo Anh Đức Hero">
+
+  <!-- Dynamic background layers -->
+  <div class="hero-bg" id="hero-bg" aria-hidden="true">
+    <div class="hero-bg-gradient" id="hero-bg-grad"></div>
+    <div class="hero-bg-noise"></div>
+    <!-- diagonal light beam -->
+    <div class="hero-light-beam"></div>
+    <!-- bokeh particles -->
+    <div class="bokeh-field" id="bokeh-field"></div>
+  </div>
+
+  <!-- Giant ghost text -->
+  <div class="ghost-text-wrap" aria-hidden="true">
+    <span class="ghost-text" id="ghost-text">WEDDING</span>
+  </div>
+
+  <!-- 3D photo carousel stage -->
+  <div class="carousel-stage" id="carousel-stage">
+    <!-- Photo cards rendered by JS -->
+  </div>
+
+  <!-- Navigation arrows -->
+  <button class="car-nav car-prev" id="car-prev" aria-label="Dịch vụ trước">
+    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+  </button>
+  <button class="car-nav car-next" id="car-next" aria-label="Dịch vụ tiếp theo">
+    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+  </button>
+
+  <!-- Hero text content -->
+  <div class="hero-copy" id="hero-copy">
+    <span class="hero-service-label" id="hero-service-label">Ảnh cưới</span>
+    <h1 class="hero-headline" id="hero-headline">Ngày trọng đại, lưu giữ bằng <span class="keep-phrase"><em>cảm xúc.</em></span></h1>
+    <p class="hero-desc" id="hero-desc">Từ khoảnh khắc tự nhiên đến concept chỉn chu, mọi cảm xúc được giữ lại trọn vẹn.</p>
+    <div class="hero-ctas">
+      <a href="#contact" class="btn btn-gold"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i>Tư vấn gói chụp</a>
+      <a href="#portfolio" class="btn btn-ghost"><i class="fa-solid fa-images" aria-hidden="true"></i>Xem bộ ảnh</a>
+    </div>
+  </div>
+
+  <!-- Scene dots indicator -->
+  <div class="hero-dots" id="hero-dots" aria-label="Scene navigation">
+    <!-- rendered by JS -->
+  </div>
+
+  <!-- Bottom right CTA -->
+  <a href="#contact" class="hero-discover" id="hero-discover">
+    <span class="hero-discover-text">ĐẶT LỊCH</span>
+    <i class="fa-solid fa-arrow-up-right-from-square hero-discover-arrow" aria-hidden="true"></i>
+  </a>
+
+  <!-- Aperture ring deco -->
+  <div class="aperture-ring" aria-hidden="true"></div>
+  <!-- Lens flare -->
+  <div class="lens-flare" aria-hidden="true"></div>
+
+</section>
+
+<!-- ══════════ SERVICES ══════════ -->
+<section class="section" id="services">
+  <div class="container">
+    <header class="sec-head reveal">
+      <span class="eyebrow">Dịch vụ</span>
+      <h2>Đầy đủ nhu cầu chụp ảnh <span class="keep-phrase"><em>cho mọi dịp quan trọng</em></span></h2>
+      <p>Mỗi dịch vụ một concept riêng — nhưng chung một chất lượng chỉn chu, đúng hẹn và đầy cảm xúc.</p>
+    </header>
+
+    <div class="svc-deck">
+      <article class="svc-frame reveal">
+        <div class="svc-img-wrap">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=480&q=75&auto=format" alt="Chụp ảnh cưới" loading="lazy" decoding="async">
+          <span class="svc-frame-tag">Wedding</span>
+          <span class="svc-lens" aria-hidden="true"></span>
+          <div class="svc-img-overlay"></div>
+        </div>
+        <div class="svc-body">
+          <span class="svc-num">01</span>
+          <h3><i class="fa-solid fa-ring service-icon" aria-hidden="true"></i>Chụp ảnh cưới</h3>
+          <p>Ghi lại ngày trọng đại bằng những khung hình tự nhiên, tinh tế và đầy cảm xúc.</p>
+          <a href="#contact" class="svc-link">Tìm hiểu <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+      <article class="svc-frame reveal d1">
+        <div class="svc-img-wrap">
+          <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?w=480&q=75&auto=format" alt="Chụp ảnh tốt nghiệp với áo cử nhân" loading="lazy" decoding="async">
+          <span class="svc-frame-tag">Graduation</span>
+          <span class="svc-lens" aria-hidden="true"></span>
+          <div class="svc-img-overlay"></div>
+        </div>
+        <div class="svc-body">
+          <span class="svc-num">02</span>
+          <h3><i class="fa-solid fa-graduation-cap service-icon" aria-hidden="true"></i>Chụp ảnh tốt nghiệp</h3>
+          <p>Lưu giữ thanh xuân, bạn bè và cột mốc trưởng thành theo phong cách trẻ trung.</p>
+          <a href="#contact" class="svc-link">Tìm hiểu <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+      <article class="svc-frame reveal d2">
+        <div class="svc-img-wrap">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=480&q=75&auto=format" alt="Chụp ảnh sự kiện" loading="lazy" decoding="async">
+          <span class="svc-frame-tag">Event</span>
+          <span class="svc-lens" aria-hidden="true"></span>
+          <div class="svc-img-overlay"></div>
+        </div>
+        <div class="svc-body">
+          <span class="svc-num">03</span>
+          <h3><i class="fa-solid fa-calendar-days service-icon" aria-hidden="true"></i>Chụp ảnh sự kiện</h3>
+          <p>Bắt trọn không khí, khoảnh khắc và câu chuyện của từng chương trình.</p>
+          <a href="#contact" class="svc-link">Tìm hiểu <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+      <article class="svc-frame reveal d3">
+        <div class="svc-img-wrap">
+          <img src="https://images.unsplash.com/photo-1609220136736-443140cffec6?w=480&q=75&auto=format" alt="Chụp ảnh gia đình ấm áp" loading="lazy" decoding="async">
+          <span class="svc-frame-tag">Family</span>
+          <span class="svc-lens" aria-hidden="true"></span>
+          <div class="svc-img-overlay"></div>
+        </div>
+        <div class="svc-body">
+          <span class="svc-num">04</span>
+          <h3><i class="fa-solid fa-people-group service-icon" aria-hidden="true"></i>Chụp ảnh gia đình</h3>
+          <p>Những bức ảnh ấm áp, gần gũi và tự nhiên cho cả gia đình.</p>
+          <a href="#contact" class="svc-link">Tìm hiểu <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+      <article class="svc-frame reveal">
+        <div class="svc-img-wrap">
+          <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=480&q=75&auto=format" alt="Chụp ảnh chân dung" loading="lazy" decoding="async">
+          <span class="svc-frame-tag">Portrait</span>
+          <span class="svc-lens" aria-hidden="true"></span>
+          <div class="svc-img-overlay"></div>
+        </div>
+        <div class="svc-body">
+          <span class="svc-num">05</span>
+          <h3><i class="fa-solid fa-user service-icon" aria-hidden="true"></i>Chụp ảnh chân dung</h3>
+          <p>Tôn lên thần thái cá nhân với ánh sáng, góc máy và màu ảnh chỉn chu.</p>
+          <a href="#contact" class="svc-link">Tìm hiểu <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+      <article class="svc-frame reveal d1">
+        <div class="svc-img-wrap">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=480&q=75&auto=format" alt="Chụp ảnh sản phẩm đồng hồ trong studio" loading="lazy" decoding="async">
+          <span class="svc-frame-tag">Product</span>
+          <span class="svc-lens" aria-hidden="true"></span>
+          <div class="svc-img-overlay"></div>
+        </div>
+        <div class="svc-body">
+          <span class="svc-num">06</span>
+          <h3><i class="fa-solid fa-box-open service-icon" aria-hidden="true"></i>Chụp ảnh sản phẩm</h3>
+          <p>Hình ảnh rõ nét, sạch, đẹp — phù hợp bán hàng và truyền thông thương hiệu.</p>
+          <a href="#contact" class="svc-link">Tìm hiểu <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+      <article class="svc-frame reveal d2">
+        <div class="svc-img-wrap">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=480&q=75&auto=format" alt="Chụp quay theo yêu cầu" loading="lazy" decoding="async">
+          <span class="svc-frame-tag">Custom</span>
+          <span class="svc-lens" aria-hidden="true"></span>
+          <div class="svc-img-overlay"></div>
+        </div>
+        <div class="svc-body">
+          <span class="svc-num">07</span>
+          <h3><i class="fa-solid fa-video service-icon" aria-hidden="true"></i>Chụp / quay theo yêu cầu</h3>
+          <p>Linh hoạt theo concept, địa điểm và mục tiêu sử dụng của khách hàng.</p>
+          <a href="#contact" class="svc-link">Liên hệ <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+      <article class="svc-frame svc-memorial reveal d3">
+        <div class="svc-img-wrap svc-memorial-img">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=480&q=75&auto=format" alt="Hoa tưởng niệm trang trọng" loading="lazy" decoding="async">
+          <div class="svc-memorial-gradient"></div>
+          <span class="svc-frame-tag">Tưởng niệm</span>
+          <span class="svc-lens" aria-hidden="true"></span>
+        </div>
+        <div class="svc-body">
+          <span class="svc-num">08</span>
+          <h3><i class="fa-solid fa-ribbon service-icon" aria-hidden="true"></i>Ảnh tang lễ / tưởng niệm</h3>
+          <p>Thực hiện trang trọng, kín đáo và tôn trọng cảm xúc gia đình trong những khoảnh khắc đặc biệt.</p>
+          <a href="#contact" class="svc-link">Tìm hiểu thêm <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ WHY US ══════════ -->
+<section class="section section-dark" id="why">
+  <div class="section-dark-bg" aria-hidden="true"></div>
+  <div class="container">
+    <header class="sec-head reveal">
+      <span class="eyebrow">Cam kết studio</span>
+      <h2>Vì sao khách hàng chọn <span class="keep-phrase"><em>Photo Anh Đức</em></span></h2>
+      <p>Sáu cam kết làm nên một buổi chụp trọn vẹn — từ lúc lên ý tưởng đến khi bạn nhận ảnh.</p>
+    </header>
+    <div class="promise-grid">
+      <article class="promise-card reveal">
+        <div class="promise-icon"><i class="fa-solid fa-camera" aria-hidden="true"></i></div>
+        <h4>Bắt khoảnh khắc tự nhiên</h4>
+        <p>Tập trung vào cảm xúc thật, không gượng ép — để mỗi tấm ảnh đều có câu chuyện riêng.</p>
+      </article>
+      <article class="promise-card reveal d1">
+        <div class="promise-icon"><i class="fa-solid fa-palette" aria-hidden="true"></i></div>
+        <h4>Màu ảnh chỉnh chuyên nghiệp</h4>
+        <p>Tông màu nhất quán, da đẹp, ánh sáng chuẩn — giữ đúng tinh thần của buổi chụp.</p>
+      </article>
+      <article class="promise-card reveal d2">
+        <div class="promise-icon"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></div>
+        <h4>Có concept rõ trước khi chụp</h4>
+        <p>Lên ý tưởng, địa điểm và moodboard cùng bạn để buổi chụp diễn ra trơn tru.</p>
+      </article>
+      <article class="promise-card reveal">
+        <div class="promise-icon"><i class="fa-solid fa-comments" aria-hidden="true"></i></div>
+        <h4>Hỗ trợ tạo dáng tận tình</h4>
+        <p>Người chưa quen chụp cũng tự tin — chúng tôi hướng dẫn từng dáng, từng biểu cảm.</p>
+      </article>
+      <article class="promise-card reveal d1">
+        <div class="promise-icon"><i class="fa-solid fa-cloud-arrow-down" aria-hidden="true"></i></div>
+        <h4>Giao file nhanh, lưu trữ kỹ</h4>
+        <p>Bàn giao đúng hẹn, lưu trữ an toàn để bạn luôn lấy lại được ảnh khi cần.</p>
+      </article>
+      <article class="promise-card reveal d2">
+        <div class="promise-icon"><i class="fa-solid fa-receipt" aria-hidden="true"></i></div>
+        <h4>Chi phí rõ ràng, dễ chọn gói</h4>
+        <p>Báo giá minh bạch theo nhu cầu — không phát sinh, không khó hiểu.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ PORTFOLIO ══════════ -->
+<section class="section" id="portfolio">
+  <div class="container">
+    <header class="sec-head reveal">
+      <span class="eyebrow">Bộ ảnh</span>
+      <h2>Một vài khoảnh khắc <span class="keep-phrase"><em>chúng tôi đã lưu giữ</em></span></h2>
+      <p>Lọc theo loại buổi chụp để xem phong cách phù hợp với nhu cầu của bạn.</p>
+    </header>
+
+    <div class="pf-filters reveal" id="pf-filters">
+      <button class="pf-tab active" data-cat="all"><i class="fa-solid fa-images" aria-hidden="true"></i>Tất cả</button>
+      <button class="pf-tab" data-cat="cuoi"><i class="fa-solid fa-ring" aria-hidden="true"></i>Cưới</button>
+      <button class="pf-tab" data-cat="totnghiep"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>Tốt nghiệp</button>
+      <button class="pf-tab" data-cat="sukien"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i>Sự kiện</button>
+      <button class="pf-tab" data-cat="giadinh"><i class="fa-solid fa-people-group" aria-hidden="true"></i>Gia đình</button>
+      <button class="pf-tab" data-cat="chandung"><i class="fa-solid fa-user" aria-hidden="true"></i>Chân dung</button>
+      <button class="pf-tab" data-cat="sanpham"><i class="fa-solid fa-box-open" aria-hidden="true"></i>Sản phẩm</button>
+    </div>
+
+    <div class="pf-masonry" id="pf-masonry">
+      <figure class="pf-shot pf-shot--xl reveal" data-cat="cuoi">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=75&auto=format" alt="Album cưới Đà Lạt" loading="lazy" decoding="async">
+        <span class="pf-chip">Cưới</span>
+        <figcaption class="pf-ov"><span class="pf-title">Album cưới · Đà Lạt</span></figcaption>
+      </figure>
+      <figure class="pf-shot pf-shot--xs reveal d1" data-cat="totnghiep">
+        <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?w=500&q=75&auto=format" alt="Tốt nghiệp ĐH Kinh tế với áo cử nhân" loading="lazy" decoding="async">
+        <span class="pf-chip">Tốt nghiệp</span>
+        <figcaption class="pf-ov"><span class="pf-title">Tốt nghiệp · ĐH Kinh tế</span></figcaption>
+      </figure>
+      <figure class="pf-shot pf-shot--lg reveal d2" data-cat="sukien">
+        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=550&q=75&auto=format" alt="Gala kỷ niệm công ty" loading="lazy" decoding="async">
+        <span class="pf-chip">Sự kiện</span>
+        <figcaption class="pf-ov"><span class="pf-title">Gala kỷ niệm công ty</span></figcaption>
+      </figure>
+      <figure class="pf-shot pf-shot--md reveal d3" data-cat="giadinh">
+        <img src="https://images.unsplash.com/photo-1609220136736-443140cffec6?w=520&q=75&auto=format" alt="Gia đình quây quần chụp ảnh kỷ niệm" loading="lazy" decoding="async">
+        <span class="pf-chip">Gia đình</span>
+        <figcaption class="pf-ov"><span class="pf-title">Gia đình · 3 thế hệ</span></figcaption>
+      </figure>
+      <figure class="pf-shot pf-shot--tall reveal" data-cat="chandung">
+        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=520&q=75&auto=format" alt="Chân dung nghệ thuật" loading="lazy" decoding="async">
+        <span class="pf-chip">Chân dung</span>
+        <figcaption class="pf-ov"><span class="pf-title">Chân dung nghệ thuật</span></figcaption>
+      </figure>
+      <figure class="pf-shot pf-shot--sm reveal d1" data-cat="sanpham">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=520&q=75&auto=format" alt="Ảnh sản phẩm đồng hồ thương hiệu" loading="lazy" decoding="async">
+        <span class="pf-chip">Sản phẩm</span>
+        <figcaption class="pf-ov"><span class="pf-title">Ảnh sản phẩm · Thương hiệu</span></figcaption>
+      </figure>
+      <figure class="pf-shot pf-shot--sm reveal d1" data-cat="cuoi">
+        <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=500&q=75&auto=format" alt="Phóng sự cưới" loading="lazy" decoding="async">
+        <span class="pf-chip">Cưới</span>
+        <figcaption class="pf-ov"><span class="pf-title">Phóng sự cưới</span></figcaption>
+      </figure>
+      <figure class="pf-shot pf-shot--lg reveal d2" data-cat="giadinh">
+        <img src="https://images.unsplash.com/photo-1598021537012-b04a50985c6c?w=540&q=75&auto=format" alt="Kỷ niệm ngày cưới ông bà" loading="lazy" decoding="async">
+        <span class="pf-chip">Gia đình</span>
+        <figcaption class="pf-ov"><span class="pf-title">Kỷ niệm ngày cưới ông bà</span></figcaption>
+      </figure>
+      <figure class="pf-shot pf-shot--md reveal d3" data-cat="totnghiep">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=520&q=75&auto=format" alt="Kỷ yếu lớp 12A" loading="lazy" decoding="async">
+        <span class="pf-chip">Tốt nghiệp</span>
+        <figcaption class="pf-ov"><span class="pf-title">Kỷ yếu · Lớp 12A</span></figcaption>
+      </figure>
+      <figure class="pf-shot pf-shot--tall reveal" data-cat="sanpham">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=520&q=75&auto=format" alt="Ảnh sản phẩm tai nghe trong studio" loading="lazy" decoding="async">
+        <span class="pf-chip">Sản phẩm</span>
+        <figcaption class="pf-ov"><span class="pf-title">Sản phẩm · Studio</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="pf-more reveal">
+      <a href="#contact" class="btn btn-ghost"><i class="fa-solid fa-images" aria-hidden="true"></i>Xem toàn bộ bộ ảnh</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ PROCESS ══════════ -->
+<section class="section section-dark" id="process">
+  <div class="section-dark-bg process-dark-bg" aria-hidden="true"></div>
+  <div class="container">
+    <header class="sec-head reveal">
+      <span class="eyebrow">Quy trình 4 bước</span>
+      <h2>Đơn giản — minh bạch — <span class="keep-phrase"><em>đúng hẹn</em></span></h2>
+      <p>Một lộ trình rõ ràng để bạn yên tâm từ lúc liên hệ đến khi nhận ảnh.</p>
+    </header>
+    <div class="film-timeline">
+      <!-- film strip top -->
+      <div class="ft-strip" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      <div class="ft-steps">
+        <div class="ft-step reveal">
+          <span class="ft-num">01</span>
+          <div class="ft-node"><i class="fa-solid fa-comments" aria-hidden="true"></i></div>
+          <h4>Tư vấn nhu cầu</h4>
+          <p>Lắng nghe mong muốn, dịp chụp và ngân sách để gợi ý hướng phù hợp.</p>
+        </div>
+        <div class="ft-step reveal d1">
+          <span class="ft-num">02</span>
+          <div class="ft-node"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></div>
+          <h4>Chọn concept / gói chụp</h4>
+          <p>Thống nhất concept, địa điểm, trang phục và gói dịch vụ cụ thể.</p>
+        </div>
+        <div class="ft-step reveal d2">
+          <span class="ft-num">03</span>
+          <div class="ft-node"><i class="fa-solid fa-camera-retro" aria-hidden="true"></i></div>
+          <h4>Tiến hành chụp</h4>
+          <p>Buổi chụp thoải mái, được hướng dẫn tạo dáng tận tình từng khoảnh khắc.</p>
+        </div>
+        <div class="ft-step reveal d3">
+          <span class="ft-num">04</span>
+          <div class="ft-node"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></div>
+          <h4>Chỉnh sửa &amp; bàn giao</h4>
+          <p>Chọn ảnh, chỉnh màu chuyên nghiệp và bàn giao đúng hẹn, lưu trữ kỹ.</p>
+        </div>
+      </div>
+      <div class="ft-strip" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ PRICING ══════════ -->
+<section class="section" id="pricing">
+  <div class="container">
+    <header class="sec-head reveal">
+      <span class="eyebrow">Gói dịch vụ</span>
+      <h2>Chọn gói chụp <span class="keep-phrase"><em>phù hợp với bạn</em></span></h2>
+      <p>Mỗi gói được thiết kế linh hoạt — liên hệ để nhận báo giá chi tiết theo nhu cầu thực tế.</p>
+    </header>
+    <div class="pkg-grid">
+      <article class="pkg-ticket reveal">
+        <div class="pkg-ticket-top">
+          <span class="pkg-type">GÓI CƠ BẢN</span>
+          <div class="pkg-price">Liên hệ báo giá</div>
+          <div class="pkg-for">Cá nhân · chân dung · nhóm nhỏ</div>
+        </div>
+        <div class="pkg-divider"><span class="pkg-hole l"></span><span class="pkg-hole r"></span></div>
+        <ul class="pkg-features">
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i>Thời gian chụp: <em>(TBD)</em></li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i>Số ảnh chỉnh sửa: <em>(TBD)</em></li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i>1 địa điểm / 1 concept</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i>Bàn giao file online</li>
+        </ul>
+        <a href="#contact" class="btn btn-ghost pkg-cta">Nhận báo giá<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </article>
+
+      <article class="pkg-ticket pkg-featured reveal d1">
+        <div class="pkg-badge"><i class="fa-solid fa-star" aria-hidden="true"></i>Phổ biến nhất</div>
+        <div class="pkg-ticket-top">
+          <span class="pkg-type">GÓI TIÊU CHUẨN</span>
+          <div class="pkg-price">Liên hệ báo giá</div>
+          <div class="pkg-for">Cưới · sự kiện · gia đình vừa</div>
+        </div>
+        <div class="pkg-divider"><span class="pkg-hole l"></span><span class="pkg-hole r"></span></div>
+        <ul class="pkg-features">
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i>Thời gian chụp: <em>(TBD)</em></li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i>Số ảnh chỉnh sửa: <em>(TBD)</em></li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i>Nhiều địa điểm / concept</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i>Album in &amp; file gốc</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i>Hỗ trợ tạo dáng &amp; ekip</li>
+        </ul>
+        <a href="#contact" class="btn btn-gold pkg-cta">Nhận báo giá<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </article>
+
+      <article class="pkg-ticket reveal d2">
+        <div class="pkg-ticket-top">
+          <span class="pkg-type">GÓI CAO CẤP</span>
+          <div class="pkg-price">Liên hệ báo giá</div>
+          <div class="pkg-for">Trọn gói cưới / sự kiện lớn</div>
+        </div>
+        <div class="pkg-divider"><span class="pkg-hole l"></span><span class="pkg-hole r"></span></div>
+        <ul class="pkg-features">
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i>Thời gian chụp: <em>(TBD)</em></li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i>Số ảnh chỉnh sửa: <em>(TBD)</em></li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i>Chụp + quay video</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i>Album cao cấp &amp; khung ảnh</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i>Ekip riêng, ưu tiên lịch</li>
+        </ul>
+        <a href="#contact" class="btn btn-ghost pkg-cta">Nhận báo giá<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </article>
+    </div>
+    <p class="pkg-note reveal">* Thời gian chụp &amp; số ảnh chỉnh sửa sẽ được cập nhật theo bảng giá chính thức.</p>
+  </div>
+</section>
+
+
+<!-- ══════════ FINAL CTA ══════════ -->
+<section class="final-cta" id="contact">
+  <div class="final-cta-bg" aria-hidden="true">
+    <div class="final-ghost-text" aria-hidden="true">MOMENTS</div>
+    <div class="final-bokeh" aria-hidden="true"></div>
+    <div class="final-flare" aria-hidden="true"></div>
+  </div>
+  <div class="container">
+    <div class="final-inner reveal">
+      <span class="eyebrow eyebrow-light">Liên hệ</span>
+      <h2 class="final-h2">Bạn có khoảnh khắc <span class="keep-phrase"><em>cần được lưu giữ?</em></span></h2>
+      <p class="final-sub">Nhắn cho Photo Anh Đức để được tư vấn concept và gói chụp phù hợp — miễn phí, không ràng buộc.</p>
+      <div class="final-ctas">
+        <a href="tel:0900000000" class="btn btn-gold"><i class="fa-solid fa-phone" aria-hidden="true"></i>Liên hệ ngay</a>
+        <a href="#portfolio" class="btn btn-ghost"><i class="fa-solid fa-images" aria-hidden="true"></i>Xem bộ ảnh</a>
+      </div>
+      <div class="final-contacts">
+        <span class="final-pill"><i class="fa-solid fa-phone" aria-hidden="true"></i>09xx xxx xxx</span>
+        <span class="final-pill"><i class="fa-solid fa-comment-dots" aria-hidden="true"></i>Zalo: photoanhduc</span>
+        <span class="final-pill"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Địa chỉ studio (TBD)</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="foot-brand-name">PHOTO <b>ANH ĐỨC</b></span>
+        <p>Studio nhiếp ảnh chuyên nghiệp — lưu giữ khoảnh khắc bằng khung hình có cảm xúc.</p>
+        <div class="foot-socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h5>Liên kết</h5>
+        <a href="#hero">Trang chủ</a>
+        <a href="#services">Dịch vụ</a>
+        <a href="#portfolio">Bộ ảnh</a>
+        <a href="#process">Quy trình</a>
+        <a href="#pricing">Bảng giá</a>
+      </div>
+      <div class="foot-col">
+        <h5>Dịch vụ</h5>
+        <a href="#services">Ảnh cưới</a>
+        <a href="#services">Tốt nghiệp</a>
+        <a href="#services">Sự kiện</a>
+        <a href="#services">Gia đình</a>
+        <a href="#services">Tưởng niệm</a>
+      </div>
+      <div class="foot-col">
+        <h5>Liên hệ</h5>
+        <span class="foot-li"><i class="fa-solid fa-phone footer-icon" aria-hidden="true"></i>09xx xxx xxx</span>
+        <span class="foot-li"><i class="fa-solid fa-comment-dots footer-icon" aria-hidden="true"></i>Zalo: photoanhduc</span>
+        <span class="foot-li"><i class="fa-solid fa-location-dot footer-icon" aria-hidden="true"></i>Địa chỉ (TBD)</span>
+        <span class="foot-li"><i class="fa-solid fa-clock footer-icon" aria-hidden="true"></i>8:00 – 20:00 hàng ngày</span>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Photo Anh Đức. Mọi quyền được bảo lưu.</span>
+      <span>Lưu giữ khoảnh khắc · bằng cảm xúc</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile sticky CTA -->
+<div class="mob-sticky-cta" id="mob-sticky-cta">
+  <a href="#contact" class="btn btn-gold"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i>Đặt lịch</a>
+  <a href="tel:0900000000" class="btn btn-ghost"><i class="fa-solid fa-phone" aria-hidden="true"></i>Gọi / Zalo</a>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

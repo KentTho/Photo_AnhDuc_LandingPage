@@ -1,0 +1,15 @@
+.claude/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+node_modules/
+dist/
+.vercel/
+
+# local workflow reports
+PHOTO_ANH_DUC_*_REPORT.md
+
+# unused legacy files
+image-slot.js
