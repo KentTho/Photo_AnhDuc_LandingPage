@@ -2787,3 +2787,149 @@ em {
     width: clamp(180px, 52vw, 240px);
   }
 }
+
+/* ================================================================
+   THƯ VIỆN WEBSITE MẪU (id="web-mau") STYLES
+   ================================================================ */
+.section-web-mau {
+  position: relative;
+  padding: var(--section-y) 0;
+  background: var(--bg);
+}
+
+.sec-head--wm {
+  text-align: center;
+  margin-bottom: clamp(40px, 6vw, 64px);
+}
+
+.wm-eyebrow {
+  font-family: var(--font-main);
+  font-size: var(--fs-label);
+  font-weight: var(--fw-bold);
+  letter-spacing: .25em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  display: inline-block;
+  margin-bottom: 12px;
+}
+
+.wm-title {
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-bold);
+  line-height: 1.25;
+  color: var(--text-main);
+  margin: 0;
+}
+
+.wm-accent {
+  font-style: italic;
+  color: var(--color-accent);
+  background: var(--gold-grad);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.wm-divider {
+  width: 120px;
+  height: 1px;
+  background: var(--color-border-accent);
+  margin: 20px auto;
+  opacity: .75;
+}
+
+.wm-desc {
+  max-width: 680px;
+  margin: 0 auto;
+  font-size: var(--fs-body);
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+/* Feature Grid matrix layout matching reference design (4 cols x 2 rows) */
+.wm-feat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 36px 28px;
+  margin-bottom: 56px;
+}
+
+.wm-feat-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  padding: 12px 8px;
+  transition: transform var(--t-base) var(--ease-snap);
+}
+
+.wm-feat-card:hover {
+  transform: translateY(-4px);
+}
+
+.wm-feat-num {
+  font-family: 'Times New Roman', Times, Georgia, serif;
+  font-size: 13px;
+  font-style: italic;
+  font-weight: 700;
+  color: var(--color-accent);
+  letter-spacing: .1em;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.wm-feat-title {
+  font-family: var(--font-main);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin: 0 0 8px;
+  line-height: 1.35;
+}
+
+.wm-feat-desc {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Actions below grid */
+.wm-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.wm-btn-main, .wm-btn-sub {
+  padding: 14px 28px;
+  font-weight: 700;
+  letter-spacing: .04em;
+}
+
+/* Responsive Web Mau Section */
+@media (max-width: 1024px) {
+  .wm-feat-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .wm-feat-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .wm-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  .wm-actions .btn {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+}
